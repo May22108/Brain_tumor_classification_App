@@ -1,0 +1,6 @@
+Flask
+gunicorn
+tensorflow-cpu
+numpy
+Pillow
+h5py

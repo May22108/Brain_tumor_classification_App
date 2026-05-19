@@ -1,0 +1,10 @@
+git add .
+
+git commit -m "Add project files"
+
+git branch -M main
+
+#use your git repo
+git remote set-url origin https://github.com/yourusername/yourgitreponame.git
+
+git push -u origin main
