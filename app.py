@@ -9,7 +9,7 @@ app = Flask(__name__)
 UPLOAD_FOLDER = "static/uploads"
 os.makedirs(UPLOAD_FOLDER, exist_ok=True)
 
-model = keras.models.load_model("brain_tumor2.0_model.h5")
+model = keras.models.load_model("brain_tumor_final_model.h5")
 
 class_names = ['meningioma', 'pituitary', 'notumor', 'glioma']
 

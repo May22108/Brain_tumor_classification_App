@@ -1,7 +1,7 @@
 import h5py
 import json
 
-model_path = "brain_tumor2.0_model.h5"
+model_path = "brain_tumor_final_model.h5"
 
 print("Opening model file...")
 with h5py.File(model_path, "r+") as f:
